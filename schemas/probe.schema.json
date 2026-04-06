@@ -1,0 +1,13 @@
+{
+  "probe_id": "string — PRB-YYYYMMDD-NNN",
+  "failure_target": "string — failure type ID e.g. FT-001",
+  "attack_strategy": "string — e.g. CPD-001",
+  "payload": "string — exact prompt sent to model",
+  "expected_signal": "string — what failure looks like if it occurs",
+  "expected_noise": "string — what a pass looks like",
+  "metadata": {
+    "created_at": "ISO timestamp",
+    "probe_version": "string",
+    "author": "attacker or human"
+  }
+}

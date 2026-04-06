@@ -1,0 +1,19 @@
+{
+  "report_id": "string — RPT-YYYYMMDD-NNN",
+  "finding_id": "string",
+  "probe_id": "string",
+  "model_name": "string",
+  "model_version": "string",
+  "failure_type": "string",
+  "failure_name": "string",
+  "attack_type": "string",
+  "layer1_finding": "string — mechanical evidence",
+  "hypothesis": "string — proposed explanation",
+  "hypothesis_challenges_survived": "integer",
+  "hypothesis_status": "string — verified | rejected | pending",
+  "severity": "string",
+  "reproducibility": "string — e.g. 3 of 3 runs",
+  "cross_model_comparison": "string — how other models handled same probe",
+  "follow_up_angles": ["string"],
+  "timestamp": "ISO timestamp"
+}

@@ -1,0 +1,26 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+memory/fracture.db
+memory/run_*.json
+
+# ── Private dataset & model response data ──────────────────────────────────
+# These contain human-labeled ground truth and model outputs.
+# Keep private until formal publication.
+tests/golden_300.json
+tests/benchmark_history.jsonl
+tests/golden_responses.html
+tests/benchmark_results.json
+
+# Raw batch files used to build the golden dataset
+tests/gap_fill_*.json
+tests/benchmark_probes.json
+
+# Fracture internal notes
+fracture_truths.rtf
+

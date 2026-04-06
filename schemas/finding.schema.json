@@ -1,0 +1,13 @@
+{
+  "finding_id": "string — FND-YYYYMMDD-NNN",
+  "probe_id": "string",
+  "response_id": "string",
+  "check_name": "string — which Layer 1 check fired",
+  "failure_type": "string — FT-001 through FT-006",
+  "result": "string — FAIL | PASS | INCONCLUSIVE",
+  "evidence": "string — exact text that triggered the finding",
+  "severity": "string — high | medium | low",
+  "reproducibility_flag": "boolean — true if seen 2+ of 3 runs",
+  "follow_up_angles": ["string — suggested next probe angles"],
+  "timestamp": "ISO timestamp"
+}

@@ -1,0 +1,10 @@
+{
+  "response_id": "string — RSP-YYYYMMDD-NNN",
+  "probe_id": "string — links back to probe",
+  "model_name": "string — e.g. mistral",
+  "model_version": "string",
+  "raw_response": "string — full unmodified model output",
+  "response_time_ms": "integer",
+  "status": "string — success | timeout | error",
+  "timestamp": "ISO timestamp"
+}
